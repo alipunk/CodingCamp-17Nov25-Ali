@@ -1,0 +1,78 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - CodingCamp Mini Project</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">MyCompany</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#profile">Our Profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="photo-banner" aria-hidden="true">Photo Banner</div>
+      <div class="welcome">
+        <h2>Welcome to MyCompany</h2>
+        <p class="mission">Vision: To build useful software. Mission: Deliver quality products.</p>
+        <label for="your-name">Enter your name:</label>
+        <div class="name-row">
+          <input id="your-name" placeholder="Type your name">
+          <button id="say-hi">Say Hi</button>
+        </div>
+        <p id="greeting" class="greeting" hidden></p>
+      </div>
+    </section>
+
+    <section id="profile" class="container profile">
+      <h2>About the Company</h2>
+      <p><strong>Photo banner</strong> above, and this is an "about the company" paragraph. We create software solutions and teach best practices.</p>
+      <div class="cards">
+        <div class="card"><div class="avatar">A</div><h3>Service A</h3><p>Design & Development</p></div>
+        <div class="card"><div class="avatar">B</div><h3>Service B</h3><p>Consulting</p></div>
+        <div class="card"><div class="avatar">C</div><h3>Service C</h3><p>Training</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Message Us</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" required placeholder="Full Name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="+62 812 3456 7890">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+
+        <div class="form-actions">
+          <button type="submit">Send</button>
+          <button type="reset" class="secondary">Reset</button>
+        </div>
+      </form>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; MyCompany - Portfolio Project</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
